@@ -22,7 +22,7 @@ const __dirname = path.dirname(__filename);
 dotenv.config()
 
 const corsOptions = {
-    origin: "https://techstore-d7du.onrender.com/",
+    origin: "https://techstore-d7du.onrender.com",
     methods:["GET", "POST", "PUT", "DELETE"],
     allowedHeaders: ['Content-Type', 'Authorization']
 }
